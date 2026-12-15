@@ -1,0 +1,2 @@
+module DebateTopicsHelper
+end

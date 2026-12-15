@@ -1,0 +1,2 @@
+class PodcastCat < ApplicationRecord
+end

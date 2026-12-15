@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  roleplay_cat: one
+  title: MyString
+  scenario: MyString
+  pic: MyString
+
+two:
+  roleplay_cat: two
+  title: MyString
+  scenario: MyString
+  pic: MyString

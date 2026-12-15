@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @podcast_cat %>
+
+<div>
+  <%= link_to "Edit this podcast cat", edit_podcast_cat_path(@podcast_cat) %> |
+  <%= link_to "Back to podcast cats", podcast_cats_path %>
+
+  <%= button_to "Destroy this podcast cat", @podcast_cat, method: :delete %>
+</div>

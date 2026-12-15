@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>TalkPalAi</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body>
+<nav>
+<h2>
+<%= link_to "photo ",  photos_path %>
+</h2>
+<%if request.path == photos_path%>
+<%= link_to "description of photo ",  descriptions_path %>
+<%= link_to " comments ",  comments_path %>
+<%end%>
+<%= link_to " categories cards ",  card_cats_path %>
+<h2>
+<%= link_to " cards ",  cards_path %>
+</h2>
+<h2>
+<%= link_to "  debate topics",  debate_topics_path %>
+</h2>
+<%= link_to " opinions ",  opinions_path %>
+<%= link_to " opinion comment ",  opinion_comments_path %>
+<h2>
+<%= link_to " characters ",  characters_path %>
+</h2>
+<%= link_to " masterpieces",  masterpieces_path %>
+<%= link_to " character prompts",  character_prompts_path %>
+<%= link_to " podcast cats",  podcast_cats_path %>
+<h2>
+<%= link_to " podcasts",  podcasts_path %>
+</h2>
+<%= link_to " roleplay cats",  roleplay_cats_path %>
+<h2>
+<%= link_to " roleplays",  roleplays_path %>
+</h2>
+<%= link_to " roleplay tasks",  roleplay_tasks_path %>
+
+</nav>
+    <%= yield %>
+  </body>
+</html>

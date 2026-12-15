@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Opinion comments</h1>
+
+<div id="opinion_comments">
+  <% @opinion_comments.each do |opinion_comment| %>
+    <%= render opinion_comment %>
+    <p>
+      <%= link_to "Show this opinion comment", opinion_comment %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New opinion comment", new_opinion_comment_path %>

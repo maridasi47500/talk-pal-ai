@@ -1,0 +1,2 @@
+module OpinionCommentsHelper
+end

@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @card_cat %>
+
+<div>
+  <%= link_to "Edit this card cat", edit_card_cat_path(@card_cat) %> |
+  <%= link_to "Back to card cats", card_cats_path %>
+
+  <%= button_to "Destroy this card cat", @card_cat, method: :delete %>
+</div>

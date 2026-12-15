@@ -1,0 +1,2 @@
+class RoleplayCat < ApplicationRecord
+end

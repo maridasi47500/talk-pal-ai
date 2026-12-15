@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Character prompts</h1>
+
+<div id="character_prompts">
+  <% @character_prompts.each do |character_prompt| %>
+    <%= render character_prompt %>
+    <p>
+      <%= link_to "Show this character prompt", character_prompt %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New character prompt", new_character_prompt_path %>

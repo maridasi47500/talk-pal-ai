@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @masterpiece %>
+
+<div>
+  <%= link_to "Edit this masterpiece", edit_masterpiece_path(@masterpiece) %> |
+  <%= link_to "Back to masterpieces", masterpieces_path %>
+
+  <%= button_to "Destroy this masterpiece", @masterpiece, method: :delete %>
+</div>

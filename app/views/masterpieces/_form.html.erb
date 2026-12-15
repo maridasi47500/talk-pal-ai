@@ -1,0 +1,42 @@
+<%= form_with(model: masterpiece) do |form| %>
+  <% if masterpiece.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(masterpiece.errors.count, "error") %> prohibited this masterpiece from being saved:</h2>
+
+      <ul>
+        <% masterpiece.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :character_id, style: "display: block" %>
+    <%= form.text_field :character_id %>
+  </div>
+
+  <div>
+    <%= form.label :title, style: "display: block" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :pic, style: "display: block" %>
+    <%= form.text_field :pic %>
+  </div>
+
+  <div>
+    <%= form.label :url, style: "display: block" %>
+    <%= form.text_field :url %>
+  </div>
+
+  <div>
+    <%= form.label :piece_type, style: "display: block" %>
+    <%= form.text_field :piece_type %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  podcast_cat: one
+  title: MyString
+  subtitle: MyString
+  content: MyString
+  pic: MyString
+
+two:
+  podcast_cat: two
+  title: MyString
+  subtitle: MyString
+  content: MyString
+  pic: MyString

@@ -1,0 +1,2 @@
+module CardCatsHelper
+end

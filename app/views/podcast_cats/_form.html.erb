@@ -1,0 +1,22 @@
+<%= form_with(model: podcast_cat) do |form| %>
+  <% if podcast_cat.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(podcast_cat.errors.count, "error") %> prohibited this podcast_cat from being saved:</h2>
+
+      <ul>
+        <% podcast_cat.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :name, style: "display: block" %>
+    <%= form.text_field :name %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

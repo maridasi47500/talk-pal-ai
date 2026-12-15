@@ -1,0 +1,2 @@
+class DebateTopic < ApplicationRecord
+end

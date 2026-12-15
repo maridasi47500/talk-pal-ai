@@ -1,0 +1,2 @@
+class CardCat < ApplicationRecord
+end

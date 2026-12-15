@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Podcast cats</h1>
+
+<div id="podcast_cats">
+  <% @podcast_cats.each do |podcast_cat| %>
+    <%= render podcast_cat %>
+    <p>
+      <%= link_to "Show this podcast cat", podcast_cat %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New podcast cat", new_podcast_cat_path %>

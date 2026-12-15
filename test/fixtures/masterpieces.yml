@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  character: one
+  title: MyString
+  pic: MyString
+  url: MyString
+  piece_type: MyString
+
+two:
+  character: two
+  title: MyString
+  pic: MyString
+  url: MyString
+  piece_type: MyString

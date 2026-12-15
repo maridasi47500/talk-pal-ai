@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @opinion_comment %>
+
+<div>
+  <%= link_to "Edit this opinion comment", edit_opinion_comment_path(@opinion_comment) %> |
+  <%= link_to "Back to opinion comments", opinion_comments_path %>
+
+  <%= button_to "Destroy this opinion comment", @opinion_comment, method: :delete %>
+</div>

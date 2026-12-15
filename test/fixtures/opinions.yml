@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  debate_topic: one
+  user: one
+  content: MyString
+
+two:
+  debate_topic: two
+  user: two
+  content: MyString

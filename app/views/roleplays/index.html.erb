@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Roleplays</h1>
+
+<div id="roleplays">
+  <% @roleplays.each do |roleplay| %>
+    <%= render roleplay %>
+    <p>
+      <%= link_to "Show this roleplay", roleplay %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New roleplay", new_roleplay_path %>

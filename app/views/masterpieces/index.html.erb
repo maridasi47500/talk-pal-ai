@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Masterpieces</h1>
+
+<div id="masterpieces">
+  <% @masterpieces.each do |masterpiece| %>
+    <%= render masterpiece %>
+    <p>
+      <%= link_to "Show this masterpiece", masterpiece %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New masterpiece", new_masterpiece_path %>

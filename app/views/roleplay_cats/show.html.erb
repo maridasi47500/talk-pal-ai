@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @roleplay_cat %>
+
+<div>
+  <%= link_to "Edit this roleplay cat", edit_roleplay_cat_path(@roleplay_cat) %> |
+  <%= link_to "Back to roleplay cats", roleplay_cats_path %>
+
+  <%= button_to "Destroy this roleplay cat", @roleplay_cat, method: :delete %>
+</div>

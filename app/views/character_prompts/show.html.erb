@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @character_prompt %>
+
+<div>
+  <%= link_to "Edit this character prompt", edit_character_prompt_path(@character_prompt) %> |
+  <%= link_to "Back to character prompts", character_prompts_path %>
+
+  <%= button_to "Destroy this character prompt", @character_prompt, method: :delete %>
+</div>

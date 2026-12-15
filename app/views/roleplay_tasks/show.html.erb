@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @roleplay_task %>
+
+<div>
+  <%= link_to "Edit this roleplay task", edit_roleplay_task_path(@roleplay_task) %> |
+  <%= link_to "Back to roleplay tasks", roleplay_tasks_path %>
+
+  <%= button_to "Destroy this roleplay task", @roleplay_task, method: :delete %>
+</div>

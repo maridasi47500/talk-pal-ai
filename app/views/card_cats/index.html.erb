@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Card cats</h1>
+
+<div id="card_cats">
+  <% @card_cats.each do |card_cat| %>
+    <%= render card_cat %>
+    <p>
+      <%= link_to "Show this card cat", card_cat %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New card cat", new_card_cat_path %>
