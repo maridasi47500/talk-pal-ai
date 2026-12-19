@@ -1,6 +1,16 @@
 <p style="color: green"><%= notice %></p>
 
 <%= render @character %>
+<form action="<%=askme_character_path(@character)%>">
+<div>
+<label>
+pose moi une question
+</label>
+<input name="q" style="width:100%;"/>
+</div>
+<input type="submit" value="demander"/>
+</form>
+
 
 <div>
   <%= link_to "Edit this character", edit_character_path(@character) %> |

@@ -1,5 +1,5 @@
 class CharactersController < ApplicationController
-  before_action :set_character, only: %i[ show edit update destroy ]
+  before_action :set_character, only: %i[ show edit update destroy askme]
 
   # GET /characters or /characters.json
   def index
@@ -8,6 +8,13 @@ class CharactersController < ApplicationController
 
   # GET /characters/1 or /characters/1.json
   def show
+
+  end
+  def askme
+    @myreq=8.times{value << (65 + rand(25)).chr}+".json"
+    File.write(@myreq, {"myname" => @composer.name, "documents" => Masterpiece.where(composer: @composer)})
+    @x=`python3.9 hello.py "#{@myreq}"`
+
   end
 
   # GET /characters/new

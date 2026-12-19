@@ -6,7 +6,11 @@ Rails.application.routes.draw do
   resources :podcast_cats
   resources :character_prompts
   resources :masterpieces
-  resources :characters
+  resources :characters do
+    member do
+      get "askme"
+    end
+  end
   resources :opinion_comments
   resources :opinions
   resources :debate_topics

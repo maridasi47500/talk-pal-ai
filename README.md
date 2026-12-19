@@ -1,25 +1,15 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
 
-Things you may want to cover:
+* Ruby version : python version : 3.9
 
-* Ruby version
+* System dependencies : chromadb, numpy 1.26, 
 
-* System dependencies
-
-* Configuration
 
 * Database creation
+- attention à la base de donnée dans chromadb
+- rake db:seed:dump FILE=db/seeds_users.rb
 
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
 
 * ...
 # talk-pal-ai
