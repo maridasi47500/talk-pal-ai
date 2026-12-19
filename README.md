@@ -4,6 +4,8 @@
 * Ruby version : python version : 3.9
 
 * System dependencies : chromadb, numpy 1.26, 
+- python3.9 -m pip install "numpy<2"
+
 
 
 * Database creation
